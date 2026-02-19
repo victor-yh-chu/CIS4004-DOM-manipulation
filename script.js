@@ -58,7 +58,7 @@ function addNewArticle() {
         <p>${text}</p>
         <p><a href="moreDetails.html">Read more...</a></p>
     `;
-    document.getElementById("articleList").prepend(article);
+    document.getElementById("articleList").append(article);
     document.getElementById("inputHeader").value = "";
     document.getElementById("inputArticle").value = "";
     document.querySelectorAll("input[name='articleType']").forEach(r => r.checked = false);
@@ -91,4 +91,5 @@ function filterArticles() {
 
     });
 }
+
 
